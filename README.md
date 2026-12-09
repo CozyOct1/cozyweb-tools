@@ -16,7 +16,7 @@ docker run --rm -p 127.0.0.1:8080:80 iib0011/omni-tools:0.7.0
 
 ## 部署与维护
 
-上线时从固定镜像摘要导出静态文件，再由 Caddy 提供服务。导出后确认目录中有 `index.html`。Caddy 示例会把应用路由回退到该入口。[静态导出与反代配置](deploy/cozyweb/README.md)
+使用 Docker 从固定镜像摘要将发行文件导出到空目录。更新时先导出到新的目录并确认其中有 `index.html`，再切换 Caddy 的挂载。Caddy 示例会把应用路由回退到该入口。[静态导出与反代配置](deploy/cozyweb/README.md)
 
 ## 上游与许可
 
