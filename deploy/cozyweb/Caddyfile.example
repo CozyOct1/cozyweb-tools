@@ -1,0 +1,6 @@
+tools.cozyweb.cloud {
+    encode zstd gzip
+    root * /srv/tools/omni
+    try_files {path} /index.html
+    file_server
+}
